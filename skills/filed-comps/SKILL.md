@@ -1,0 +1,13 @@
+---
+name: filed-comps
+description: Build a comparable-companies table from filed financials and daily prices, when asked for comps, peers, or relative valuation.
+---
+
+1. **Agree the peer set:** Start from the companies the user names, or propose five to eight peers in the same sub-industry and comparable scale, stating why each is included (and why any obvious close peer was excluded).
+2. **Pull clean, aligned financials:** For every company, pull trailing-twelve-month revenue, operating income, D&A, net income, operating cash flow, and capex from standardized consolidated financial statements (latest amended/restated basis, total company without segment double-counting), plus latest balance-sheet debt, operating and finance leases, cash and short-term investments, and diluted shares—deduplicated to one latest period per company as of a single valuation date.
+3. **Handle foreign private issuers (Form 20-F/6-K) and ADR ratios explicitly:** When any peer reports in a non-USD currency (such as EUR, TWD, DKK, or JPY), convert filed figures to USD using spot or period-average exchange rates and apply exact ADR-to-ordinary share ratios (for example, 1 ADR = 5 ordinary shares for `$TSM`) before computing market cap and multiples. Never mix reporting currencies or pair ordinary share counts with ADR prices.
+4. **Compute valuation & operating metrics:** Calculate market cap (share price × diluted shares), enterprise value (state clearly whether operating lease liabilities are included), EV/revenue, EV/EBITDA, EV/EBIT, P/E, FCF yield (on market cap), YoY revenue growth, operating margin, and ROIC so valuation multiples are read alongside growth and capital quality.
+5. **Handle comparability gaps honestly:** Note any peer whose fiscal calendar, accounting standard (IFRS vs. US-GAAP), or non-recurring items distort comparability, and exclude distressed or negative-denominator outliers from peer medians rather than letting them skew summary statistics. When a filer lacks a standardized line item, inspect its company-specific XBRL filing tag or mark the cell missing—never treat a missing figure as zero.
+6. **Cite every filed input, FX rate, price, and derived multiple** to its primary source.
+
+Output: open with a 2–3 sentence verdict on where the subject screens cheap or expensive relative to its growth and margin profile. Follow with a cited comparable-companies table (subject highlighted, alongside peer median and range) plus an embedded scatter chart (for example, revenue growth or operating margin vs. EV/EBIT) when it clarifies the valuation spread. State the valuation as-of date and any FX or ADR conversions explicitly.
