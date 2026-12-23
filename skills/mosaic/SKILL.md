@@ -1,6 +1,7 @@
 ---
 name: mosaic
 description: Hunt for genuine investment variant perception (alpha) using Analysis of Competing Hypotheses and two-hop triangulation across independent, involuntary public filings and regulatory records. Invoke with `/mosaic` on any ticker, private company, debate, or market theme when you want non-obvious cross-source breakthroughs rather than a standard filing summary.
+disable-model-invocation: true
 ---
 
 # Mosaic Research

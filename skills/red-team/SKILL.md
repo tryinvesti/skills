@@ -1,6 +1,7 @@
 ---
 name: red-team
 description: Adversarially stress-test a stock's bull case, pitch, draft memo, or thesis note by inverting what the current price implies, hunting for outside-filing contradictions and confounded proxies across independent tracks, and naming the exact numbers that break the bet.
+disable-model-invocation: true
 ---
 
 Assume the reader already knows the bull pitch. Your job is not to summarize the prospectus or balance both sides politely: it is to run an unusually strict adversarial audit and find the sharpest, verifiable ways the thesis fails.

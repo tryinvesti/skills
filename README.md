@@ -7,10 +7,10 @@ Every skill is a plain `SKILL.md` file following the open Agent Skills specifica
 ## Skills (`skills/`)
 
 ### Deep Research & Variant Perception
-- **`swarm`** — Deploy a coordinated parallel swarm of 5 to 50+ specialized research subagents across companies, supply chains, filings, regulatory records, and live web sources, synthesized into one cited institutional deliverable.
-- **`mosaic`** — Hunt for genuine variant perception using Analysis of Competing Hypotheses (ACH) and two-hop triangulation across independent, involuntary primary sources.
-- **`investment-memo`** — Institutional investment memo built from primary filings, market data, ecosystem checks, valuation, and an independent red-team audit.
-- **`red-team`** — Adversarial stress test of a long or short thesis: price inversion, fully diluted share count, balance-sheet commitments, and outside-filing kill shots.
+- **`swarm`** *(manual-only, `/swarm`)* — Deploy a coordinated parallel swarm of 5 to 50+ specialized research subagents across companies, supply chains, filings, regulatory records, and live web sources, synthesized into one cited institutional deliverable.
+- **`mosaic`** *(manual-only, `/mosaic`)* — Hunt for genuine variant perception using Analysis of Competing Hypotheses (ACH) and two-hop triangulation across independent, involuntary primary sources.
+- **`investment-memo`** *(manual-only, `/investment-memo`)* — Institutional investment memo built from primary filings, market data, ecosystem checks, valuation, and an independent red-team audit.
+- **`red-team`** *(manual-only, `/red-team`)* — Adversarial stress test of a long or short thesis: price inversion, fully diluted share count, balance-sheet commitments, and outside-filing kill shots.
 - **`research-brief`** — Cross-layer research brief combining filings, events, insider behavior, and macro/industry context.
 - **`thesis-check`** — Audit an existing thesis note claim by claim against fresh primary evidence.
 - **`verify-claim`** — Verify any financial, operational, or market claim directly against primary filings and official records.

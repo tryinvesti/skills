@@ -1,6 +1,7 @@
 ---
 name: investment-memo
 description: Write an institutional investment memo on a company covering what the price implies, unit economics, financial record, valuation, outside evidence, and risks, audited by an independent red-team pass, when asked for a memo, a write-up, a pitch, an initiation, or a full view on a stock.
+disable-model-invocation: true
 ---
 
 A memo is read by a decision-maker who already knows the headline and decides in five minutes whether to go deeper. Skip Wikipedia descriptions and retail buy/sell slogans: every section must earn its space with primary-source evidence and survive an adversarial audit.

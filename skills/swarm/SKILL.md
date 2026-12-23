@@ -1,6 +1,7 @@
 ---
 name: swarm
 description: Deploy a coordinated parallel swarm of 5 to 50+ specialized research subagents across companies, supply chains, filings, regulatory records, and live web sources, then synthesize every track into one cited, quantified institutional deliverable. Invoke with `/swarm` when a question needs deep multi-entity teardowns, ecosystem triangulation, adversarial bull/bear pods, or broad cross-company diligence that benefits from isolated deep dives running concurrently.
+disable-model-invocation: true
 ---
 
 # Research Swarm
